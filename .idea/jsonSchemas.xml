@@ -3,6 +3,22 @@
   <component name="JsonSchemaMappingsProjectConfiguration">
     <state>
       <map>
+        <entry key="GitHub Action">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="GitHub Action" />
+              <option name="relativePathToSchema" value="https://www.schemastore.org/github-action.json" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value=".github/actions/cached-deps/action.yml" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
         <entry key="GitHub Workflow">
           <value>
             <SchemaInfo>
@@ -13,6 +29,58 @@
                 <list>
                   <Item>
                     <option name="path" value=".github/workflows/ci.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/echo-wf.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/output.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/artifact.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/conditions.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/matrix.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/reusable.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/reuse-example.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/secrets.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/outputs.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/containers.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/composite-action.yml" />
+                  </Item>
+                  <Item>
+                    <option name="path" value=".github/workflows/javascript-action.yml" />
+                  </Item>
+                </list>
+              </option>
+            </SchemaInfo>
+          </value>
+        </entry>
+        <entry key="package.json">
+          <value>
+            <SchemaInfo>
+              <option name="name" value="package.json" />
+              <option name="relativePathToSchema" value="https://www.schemastore.org/package.json" />
+              <option name="applicationDefined" value="true" />
+              <option name="patterns">
+                <list>
+                  <Item>
+                    <option name="path" value="package.json" />
                   </Item>
                 </list>
               </option>
